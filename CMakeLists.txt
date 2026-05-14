@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.21)
+project(TestMono)
+set(CMAKE_CXX_STANDARD 17)
+
+set(TESTMONO_ROOT_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+set(TESTMONO_INCLUDE_DIR ${TESTMONO_ROOT_DIR}/include)
+set(TESTMONO_LIB_DIR ${TESTMONO_ROOT_DIR}/lib)
+set(TESTMONO_RESOURCE_DIR ${TESTMONO_ROOT_DIR}/Test1-CppUseCSLib/resource)
+
+add_subdirectory(Test1-CppUseCSLib)

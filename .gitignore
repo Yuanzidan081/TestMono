@@ -1,0 +1,62 @@
+# ==========================================
+# 1. CMake & Build Outputs (核心过滤)
+# ==========================================
+build/
+out/
+obj/
+Intermideate/
+Properties/
+CMakeSettings.json
+CMakeUserPresets.json
+
+# ==========================================
+# 2. Visual Studio (IDE 相关)
+# ==========================================
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+
+# ==========================================
+# 3. 编译中间产物 (C++/C#)
+# ==========================================
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# ==========================================
+# 4. Unity
+# ==========================================
+Logs
+Library
+Temp
+UserSettings
+UserSettings
+*.csproj
+
+# ==========================================
+# 5. AI
+# ==========================================
+.github
+openspec
